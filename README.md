@@ -113,4 +113,8 @@ https://huggingface.co/docs/lerobot/il_robots
 
 ## Notes
 
+> [!IMPORTANT]
+> **This plugin has been natively integrated into the LeRobot framework and is no longer maintained.** The B601 follower functionality provided by this repository is now part of [LeRobot](https://github.com/huggingface/lerobot) itself (since v0.6.0), so you can use LeRobot directly without installing this package. **This repository will no longer receive updates.**
+
+
 *   About calibration: the reBot Arm doesn't need an explicit calibration, it only reset every motor's zero position on the launch time of the lerobot scripts.
